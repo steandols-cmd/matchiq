@@ -1,4 +1,4 @@
-# Källinventering (2026-11-23T14:39:42Z)
+# Källinventering (2026-11-30T15:28:10Z)
 
 Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py` i GitHub Actions.
 
@@ -107,60 +107,68 @@ Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py`
 
 Repon i organisationen: 36. Fel: inga
 
-### Matcher idag och kommande 7 dagar enligt OpenFootball (50 st)
+### Matcher idag och kommande 7 dagar enligt OpenFootball (58 st)
 
 | Datum | Tid (lokal) | Tävling | Hemma | Borta | Omgång |
 |---|---|---|---|---|---|
-| 2026-11-23 | 18:30 | ITA1 | AC Monza | ACF Fiorentina | Matchday 12 |
-| 2026-11-23 | 20:45 | ITA1 | Juventus FC | Venezia FC | Matchday 12 |
-| 2026-11-27 | 20:30 | GER1 | SV Werder Bremen | Borussia Mönchengladbach | Matchday 11 |
-| 2026-11-27 | 20:45 | FRA1 | Stade Brestois 29 | Paris FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Leeds United FC | Coventry City FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Ipswich Town FC | Aston Villa FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Arsenal FC | Manchester City FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Manchester United FC | Brentford FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Everton FC | Liverpool FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Fulham FC | AFC Bournemouth | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Nottingham Forest FC | Chelsea FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Brighton & Hove Albion FC | Newcastle United FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Sunderland AFC | Tottenham Hotspur FC | Matchday 12 |
-| 2026-11-28 | 15:00 | ENG1 | Crystal Palace FC | Hull City AFC | Matchday 12 |
-| 2026-11-28 | 15:30 | GER1 | 1. FC Köln | SV 07 Elversberg | Matchday 11 |
-| 2026-11-28 | 15:30 | GER1 | 1. FSV Mainz 05 | 1. FC Union Berlin | Matchday 11 |
-| 2026-11-28 | 15:30 | GER1 | SC Paderborn 07 | FC Schalke 04 | Matchday 11 |
-| 2026-11-28 | 15:30 | GER1 | Hamburger SV | FC Bayern München | Matchday 11 |
-| 2026-11-28 | 17:15 | FRA1 | Angers SCO | Racing Club de Lens | Matchday 12 |
-| 2026-11-28 | 18:30 | GER1 | VfB Stuttgart | Eintracht Frankfurt | Matchday 11 |
-| 2026-11-28 | 20:45 | FRA1 | Le Mans FC | Lille OSC | Matchday 12 |
-| 2026-11-28 | 20:45 | FRA1 | OGC Nice | ES Troyes AC | Matchday 12 |
-| 2026-11-28 | 20:45 | FRA1 | Le Havre AC | RC Strasbourg Alsace | Matchday 12 |
-| 2026-11-28 | 20:45 | FRA1 | Paris Saint-Germain FC | FC Lorient | Matchday 12 |
-| 2026-11-29 | – | ESP1 | RC Celta de Vigo | Villarreal CF | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Elche CF | Club Atlético de Madrid | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Real Betis Balompié | Rayo Vallecano de Madrid | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Valencia CF | CA Osasuna | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Real Madrid CF | Deportivo Alavés | Matchday 14 |
-| 2026-11-29 | – | ESP1 | RCD Espanyol de Barcelona | Getafe CF | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Real Sociedad de Fútbol | Sevilla FC | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Levante UD | Real Racing Club de Santander | Matchday 14 |
-| 2026-11-29 | – | ESP1 | RC Deportivo La Coruña | FC Barcelona | Matchday 14 |
-| 2026-11-29 | – | ESP1 | Málaga CF | Athletic Club | Matchday 14 |
-| 2026-11-29 | – | ITA1 | US Sassuolo Calcio | SSC Napoli | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Cagliari Calcio | AC Milan | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Como 1907 | Juventus FC | Matchday 13 |
-| 2026-11-29 | – | ITA1 | AS Roma | AC Monza | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Frosinone Calcio | Parma Calcio 1913 | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Torino FC | SS Lazio | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Venezia FC | Bologna FC 1909 | Matchday 13 |
-| 2026-11-29 | – | ITA1 | US Lecce | Atalanta BC | Matchday 13 |
-| 2026-11-29 | – | ITA1 | Udinese Calcio | ACF Fiorentina | Matchday 13 |
-| 2026-11-29 | – | ITA1 | FC Internazionale Milano | Genoa CFC | Matchday 13 |
-| 2026-11-29 | 15:00 | FRA1 | AJ Auxerre | Olympique de Marseille | Matchday 12 |
-| 2026-11-29 | 15:30 | GER1 | SC Freiburg | RB Leipzig | Matchday 11 |
-| 2026-11-29 | 17:15 | FRA1 | Toulouse FC | Stade Rennais FC 1901 | Matchday 12 |
-| 2026-11-29 | 17:30 | GER1 | TSG 1899 Hoffenheim | FC Augsburg | Matchday 11 |
-| 2026-11-29 | 19:30 | GER1 | Borussia Dortmund | Bayer 04 Leverkusen | Matchday 11 |
-| 2026-11-29 | 20:45 | FRA1 | Olympique Lyonnais | AS Monaco FC | Matchday 12 |
+| 2026-12-02 | 20:00 | ENG1 | Tottenham Hotspur FC | Fulham FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Liverpool FC | Sunderland AFC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Hull City AFC | Nottingham Forest FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Chelsea FC | Crystal Palace FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Aston Villa FC | Everton FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Brentford FC | Arsenal FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Coventry City FC | Ipswich Town FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Manchester City FC | Leeds United FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | Newcastle United FC | Manchester United FC | Matchday 13 |
+| 2026-12-02 | 20:00 | ENG1 | AFC Bournemouth | Brighton & Hove Albion FC | Matchday 13 |
+| 2026-12-05 | – | FRA1 | ES Troyes AC | Olympique Lyonnais | Matchday 13 |
+| 2026-12-05 | – | FRA1 | AS Monaco FC | Angers SCO | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Racing Club de Lens | Le Havre AC | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Lille OSC | AJ Auxerre | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Olympique de Marseille | OGC Nice | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Stade Rennais FC 1901 | Stade Brestois 29 | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Toulouse FC | Paris Saint-Germain FC | Matchday 13 |
+| 2026-12-05 | – | FRA1 | RC Strasbourg Alsace | FC Lorient | Matchday 13 |
+| 2026-12-05 | – | FRA1 | Paris FC | Le Mans FC | Matchday 13 |
+| 2026-12-05 | – | GER1 | 1. FC Union Berlin | Hamburger SV | Matchday 12 |
+| 2026-12-05 | – | GER1 | FC Schalke 04 | Borussia Dortmund | Matchday 12 |
+| 2026-12-05 | – | GER1 | Bayer 04 Leverkusen | Borussia Mönchengladbach | Matchday 12 |
+| 2026-12-05 | – | GER1 | Eintracht Frankfurt | SV Werder Bremen | Matchday 12 |
+| 2026-12-05 | – | GER1 | RB Leipzig | 1. FSV Mainz 05 | Matchday 12 |
+| 2026-12-05 | – | GER1 | SV 07 Elversberg | VfB Stuttgart | Matchday 12 |
+| 2026-12-05 | – | GER1 | SC Freiburg | TSG 1899 Hoffenheim | Matchday 12 |
+| 2026-12-05 | – | GER1 | FC Bayern München | SC Paderborn 07 | Matchday 12 |
+| 2026-12-05 | – | GER1 | FC Augsburg | 1. FC Köln | Matchday 12 |
+| 2026-12-05 | 15:00 | ENG1 | Tottenham Hotspur FC | Arsenal FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Manchester United FC | Coventry City FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Leeds United FC | Ipswich Town FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Newcastle United FC | Sunderland AFC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Chelsea FC | Liverpool FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Brentford FC | Manchester City FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | AFC Bournemouth | Hull City AFC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Aston Villa FC | Crystal Palace FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Nottingham Forest FC | Brighton & Hove Albion FC | Matchday 14 |
+| 2026-12-05 | 15:00 | ENG1 | Everton FC | Fulham FC | Matchday 14 |
+| 2026-12-06 | – | ESP1 | CA Osasuna | Elche CF | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Sevilla FC | Málaga CF | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Deportivo Alavés | RCD Espanyol de Barcelona | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Club Atlético de Madrid | Real Betis Balompié | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Real Racing Club de Santander | RC Deportivo La Coruña | Matchday 15 |
+| 2026-12-06 | – | ESP1 | FC Barcelona | RC Celta de Vigo | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Getafe CF | Valencia CF | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Athletic Club | Real Madrid CF | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Villarreal CF | Real Sociedad de Fútbol | Matchday 15 |
+| 2026-12-06 | – | ESP1 | Rayo Vallecano de Madrid | Levante UD | Matchday 15 |
+| 2026-12-06 | – | ITA1 | Genoa CFC | Torino FC | Matchday 14 |
+| 2026-12-06 | – | ITA1 | Juventus FC | Udinese Calcio | Matchday 14 |
+| 2026-12-06 | – | ITA1 | Frosinone Calcio | FC Internazionale Milano | Matchday 14 |
+| 2026-12-06 | – | ITA1 | Bologna FC 1909 | AS Roma | Matchday 14 |
+| 2026-12-06 | – | ITA1 | ACF Fiorentina | Cagliari Calcio | Matchday 14 |
+| 2026-12-06 | – | ITA1 | SS Lazio | Atalanta BC | Matchday 14 |
+| 2026-12-06 | – | ITA1 | AC Milan | Parma Calcio 1913 | Matchday 14 |
+| 2026-12-06 | – | ITA1 | Venezia FC | US Sassuolo Calcio | Matchday 14 |
+| 2026-12-06 | – | ITA1 | AC Monza | Como 1907 | Matchday 14 |
+| 2026-12-06 | – | ITA1 | SSC Napoli | US Lecce | Matchday 14 |
 
 ## StatsBomb Open Data
 
