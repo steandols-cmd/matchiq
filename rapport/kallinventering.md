@@ -1,4 +1,4 @@
-# Källinventering (2026-11-30T15:28:10Z)
+# Källinventering (2026-12-07T15:22:59Z)
 
 Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py` i GitHub Actions.
 
@@ -107,68 +107,58 @@ Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py`
 
 Repon i organisationen: 36. Fel: inga
 
-### Matcher idag och kommande 7 dagar enligt OpenFootball (58 st)
+### Matcher idag och kommande 7 dagar enligt OpenFootball (48 st)
 
 | Datum | Tid (lokal) | Tävling | Hemma | Borta | Omgång |
 |---|---|---|---|---|---|
-| 2026-12-02 | 20:00 | ENG1 | Tottenham Hotspur FC | Fulham FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Liverpool FC | Sunderland AFC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Hull City AFC | Nottingham Forest FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Chelsea FC | Crystal Palace FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Aston Villa FC | Everton FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Brentford FC | Arsenal FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Coventry City FC | Ipswich Town FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Manchester City FC | Leeds United FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | Newcastle United FC | Manchester United FC | Matchday 13 |
-| 2026-12-02 | 20:00 | ENG1 | AFC Bournemouth | Brighton & Hove Albion FC | Matchday 13 |
-| 2026-12-05 | – | FRA1 | ES Troyes AC | Olympique Lyonnais | Matchday 13 |
-| 2026-12-05 | – | FRA1 | AS Monaco FC | Angers SCO | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Racing Club de Lens | Le Havre AC | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Lille OSC | AJ Auxerre | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Olympique de Marseille | OGC Nice | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Stade Rennais FC 1901 | Stade Brestois 29 | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Toulouse FC | Paris Saint-Germain FC | Matchday 13 |
-| 2026-12-05 | – | FRA1 | RC Strasbourg Alsace | FC Lorient | Matchday 13 |
-| 2026-12-05 | – | FRA1 | Paris FC | Le Mans FC | Matchday 13 |
-| 2026-12-05 | – | GER1 | 1. FC Union Berlin | Hamburger SV | Matchday 12 |
-| 2026-12-05 | – | GER1 | FC Schalke 04 | Borussia Dortmund | Matchday 12 |
-| 2026-12-05 | – | GER1 | Bayer 04 Leverkusen | Borussia Mönchengladbach | Matchday 12 |
-| 2026-12-05 | – | GER1 | Eintracht Frankfurt | SV Werder Bremen | Matchday 12 |
-| 2026-12-05 | – | GER1 | RB Leipzig | 1. FSV Mainz 05 | Matchday 12 |
-| 2026-12-05 | – | GER1 | SV 07 Elversberg | VfB Stuttgart | Matchday 12 |
-| 2026-12-05 | – | GER1 | SC Freiburg | TSG 1899 Hoffenheim | Matchday 12 |
-| 2026-12-05 | – | GER1 | FC Bayern München | SC Paderborn 07 | Matchday 12 |
-| 2026-12-05 | – | GER1 | FC Augsburg | 1. FC Köln | Matchday 12 |
-| 2026-12-05 | 15:00 | ENG1 | Tottenham Hotspur FC | Arsenal FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Manchester United FC | Coventry City FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Leeds United FC | Ipswich Town FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Newcastle United FC | Sunderland AFC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Chelsea FC | Liverpool FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Brentford FC | Manchester City FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | AFC Bournemouth | Hull City AFC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Aston Villa FC | Crystal Palace FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Nottingham Forest FC | Brighton & Hove Albion FC | Matchday 14 |
-| 2026-12-05 | 15:00 | ENG1 | Everton FC | Fulham FC | Matchday 14 |
-| 2026-12-06 | – | ESP1 | CA Osasuna | Elche CF | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Sevilla FC | Málaga CF | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Deportivo Alavés | RCD Espanyol de Barcelona | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Club Atlético de Madrid | Real Betis Balompié | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Real Racing Club de Santander | RC Deportivo La Coruña | Matchday 15 |
-| 2026-12-06 | – | ESP1 | FC Barcelona | RC Celta de Vigo | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Getafe CF | Valencia CF | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Athletic Club | Real Madrid CF | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Villarreal CF | Real Sociedad de Fútbol | Matchday 15 |
-| 2026-12-06 | – | ESP1 | Rayo Vallecano de Madrid | Levante UD | Matchday 15 |
-| 2026-12-06 | – | ITA1 | Genoa CFC | Torino FC | Matchday 14 |
-| 2026-12-06 | – | ITA1 | Juventus FC | Udinese Calcio | Matchday 14 |
-| 2026-12-06 | – | ITA1 | Frosinone Calcio | FC Internazionale Milano | Matchday 14 |
-| 2026-12-06 | – | ITA1 | Bologna FC 1909 | AS Roma | Matchday 14 |
-| 2026-12-06 | – | ITA1 | ACF Fiorentina | Cagliari Calcio | Matchday 14 |
-| 2026-12-06 | – | ITA1 | SS Lazio | Atalanta BC | Matchday 14 |
-| 2026-12-06 | – | ITA1 | AC Milan | Parma Calcio 1913 | Matchday 14 |
-| 2026-12-06 | – | ITA1 | Venezia FC | US Sassuolo Calcio | Matchday 14 |
-| 2026-12-06 | – | ITA1 | AC Monza | Como 1907 | Matchday 14 |
-| 2026-12-06 | – | ITA1 | SSC Napoli | US Lecce | Matchday 14 |
+| 2026-12-12 | – | FRA1 | OGC Nice | Racing Club de Lens | Matchday 14 |
+| 2026-12-12 | – | FRA1 | Paris Saint-Germain FC | Paris FC | Matchday 14 |
+| 2026-12-12 | – | FRA1 | Angers SCO | RC Strasbourg Alsace | Matchday 14 |
+| 2026-12-12 | – | FRA1 | Stade Brestois 29 | ES Troyes AC | Matchday 14 |
+| 2026-12-12 | – | FRA1 | Le Havre AC | Le Mans FC | Matchday 14 |
+| 2026-12-12 | – | FRA1 | Stade Rennais FC 1901 | AS Monaco FC | Matchday 14 |
+| 2026-12-12 | – | FRA1 | FC Lorient | Lille OSC | Matchday 14 |
+| 2026-12-12 | – | FRA1 | AJ Auxerre | Toulouse FC | Matchday 14 |
+| 2026-12-12 | – | GER1 | SC Paderborn 07 | SV 07 Elversberg | Matchday 13 |
+| 2026-12-12 | – | GER1 | SV Werder Bremen | Bayer 04 Leverkusen | Matchday 13 |
+| 2026-12-12 | – | GER1 | VfB Stuttgart | 1. FC Union Berlin | Matchday 13 |
+| 2026-12-12 | – | GER1 | Borussia Dortmund | FC Augsburg | Matchday 13 |
+| 2026-12-12 | – | GER1 | Hamburger SV | FC Schalke 04 | Matchday 13 |
+| 2026-12-12 | – | GER1 | 1. FSV Mainz 05 | SC Freiburg | Matchday 13 |
+| 2026-12-12 | – | GER1 | 1. FC Köln | RB Leipzig | Matchday 13 |
+| 2026-12-12 | – | GER1 | TSG 1899 Hoffenheim | FC Bayern München | Matchday 13 |
+| 2026-12-12 | – | GER1 | Borussia Mönchengladbach | Eintracht Frankfurt | Matchday 13 |
+| 2026-12-12 | 15:00 | ENG1 | Sunderland AFC | Nottingham Forest FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Crystal Palace FC | Manchester United FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Hull City AFC | Tottenham Hotspur FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Brighton & Hove Albion FC | Everton FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Ipswich Town FC | Newcastle United FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Coventry City FC | Aston Villa FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Arsenal FC | AFC Bournemouth | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Manchester City FC | Chelsea FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Liverpool FC | Leeds United FC | Matchday 15 |
+| 2026-12-12 | 15:00 | ENG1 | Fulham FC | Brentford FC | Matchday 15 |
+| 2026-12-13 | – | ESP1 | RCD Espanyol de Barcelona | RC Celta de Vigo | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Málaga CF | FC Barcelona | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Real Madrid CF | CA Osasuna | Matchday 16 |
+| 2026-12-13 | – | ESP1 | RC Deportivo La Coruña | Athletic Club | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Levante UD | Deportivo Alavés | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Elche CF | Sevilla FC | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Villarreal CF | Rayo Vallecano de Madrid | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Real Betis Balompié | Real Racing Club de Santander | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Real Sociedad de Fútbol | Getafe CF | Matchday 16 |
+| 2026-12-13 | – | ESP1 | Club Atlético de Madrid | Valencia CF | Matchday 16 |
+| 2026-12-13 | – | ITA1 | SSC Napoli | AC Milan | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Como 1907 | Bologna FC 1909 | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Udinese Calcio | Frosinone Calcio | Matchday 15 |
+| 2026-12-13 | – | ITA1 | US Lecce | US Sassuolo Calcio | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Parma Calcio 1913 | ACF Fiorentina | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Cagliari Calcio | Venezia FC | Matchday 15 |
+| 2026-12-13 | – | ITA1 | FC Internazionale Milano | Torino FC | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Juventus FC | AC Monza | Matchday 15 |
+| 2026-12-13 | – | ITA1 | Atalanta BC | Genoa CFC | Matchday 15 |
+| 2026-12-13 | – | ITA1 | SS Lazio | AS Roma | Matchday 15 |
+| 2026-12-13 | 20:45 | FRA1 | Olympique Lyonnais | Olympique de Marseille | Matchday 14 |
 
 ## StatsBomb Open Data
 
@@ -227,18 +217,18 @@ Villkor (utdrag ur README):
 
 ## Wyscout/figshare (Pappalardo m.fl. 2019)
 
-- **Mapping of event identifiers to event names** – licens CC BY 4.0 – eventid2name.csv (0.0 MB)
-- **Mapping of tag identifiers to tag names** – licens CC BY 4.0 – tags2name.csv (0.0 MB)
-- **Data paper on soccer-logs** – licens CC BY 4.0 – data_paper_soccer_nsd.pdf (4.6 MB)
-- **Plots replication code of Nature Scientific Data paper** – licens CC BY 4.0 – soccer_nsd_code.ipynb (0.9 MB)
-- **PlayeRanks** – licens CC BY 4.0 – playerank.json (6.2 MB)
-- **Referees** – licens CC BY 4.0 – referees.json (0.2 MB)
-- **Coaches** – licens CC BY 4.0 – coaches.json (0.1 MB)
-- **Players** – licens CC BY 4.0 – players.json (1.7 MB)
-- **Teams** – licens CC BY 4.0 – teams.json (0.0 MB)
-- **Competitions** – licens CC BY 4.0 – competitions.json (0.0 MB)
-- **Events** – licens CC BY 4.0 – events.zip (77.3 MB)
-- **Matches** – licens CC BY 4.0 – matches.zip (0.6 MB)
+- **Mapping of event identifiers to event names** – licens None – eventid2name.csv (0.0 MB)
+- **Mapping of tag identifiers to tag names** – licens None – tags2name.csv (0.0 MB)
+- **Data paper on soccer-logs** – licens None – data_paper_soccer_nsd.pdf (4.6 MB)
+- **Plots replication code of Nature Scientific Data paper** – licens None – soccer_nsd_code.ipynb (0.9 MB)
+- **PlayeRanks** – licens None – playerank.json (6.2 MB)
+- **Referees** – licens None – referees.json (0.2 MB)
+- **Coaches** – licens None – coaches.json (0.1 MB)
+- **Players** – licens None – players.json (1.7 MB)
+- **Teams** – licens None – teams.json (0.0 MB)
+- **Competitions** – licens None – competitions.json (0.0 MB)
+- **Events** – licens None – events.zip (77.3 MB)
+- **Matches** – licens None – matches.zip (0.6 MB)
 
 ## robots.txt för värdar som används
 

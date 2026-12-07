@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T15:28:10Z",
+ "generated_utc": "2026-12-07T15:22:59Z",
  "openfootball": {
   "repos": {
    "clubs": {
@@ -29,7 +29,7 @@
    },
    "england": {
     "default_branch": "master",
-    "pushed_at": "2026-10-15T14:42:32Z",
+    "pushed_at": "2026-12-01T13:28:37Z",
     "license": "CC0-1.0"
    },
    "north-america-gold-cup": {
@@ -163,7 +163,7 @@
    },
    "awesome-football": {
     "default_branch": "master",
-    "pushed_at": "2026-09-30T10:56:35Z",
+    "pushed_at": "2026-12-04T13:19:47Z",
     "license": null
    },
    "league-starter": {
@@ -173,14 +173,14 @@
    },
    "football.json": {
     "default_branch": "master",
-    "pushed_at": "2026-09-22T09:33:50Z",
+    "pushed_at": "2026-12-03T17:51:00Z",
     "license": "CC0-1.0",
     "n_files": 294,
     "truncated": false
    },
    "worldcup.json": {
     "default_branch": "master",
-    "pushed_at": "2026-08-11T11:38:25Z",
+    "pushed_at": "2026-12-01T13:26:48Z",
     "license": "CC0-1.0"
    },
    "opendata-theme": {
@@ -1566,467 +1566,387 @@
   "errors": [],
   "upcoming": [
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "1. FC Union Berlin",
-    "away": "Hamburger SV",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "FC Schalke 04",
-    "away": "Borussia Dortmund",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "Bayer 04 Leverkusen",
-    "away": "Borussia Mönchengladbach",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "Eintracht Frankfurt",
-    "away": "SV Werder Bremen",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "RB Leipzig",
-    "away": "1. FSV Mainz 05",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "SV 07 Elversberg",
-    "away": "VfB Stuttgart",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "SC Freiburg",
-    "away": "TSG 1899 Hoffenheim",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "FC Bayern München",
-    "away": "SC Paderborn 07",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "FC Augsburg",
-    "away": "1. FC Köln",
-    "round": "Matchday 12",
-    "competition": "GER1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Tottenham Hotspur FC",
-    "away": "Fulham FC",
+    "home": "SC Paderborn 07",
+    "away": "SV 07 Elversberg",
     "round": "Matchday 13",
-    "competition": "ENG1"
+    "competition": "GER1"
    },
    {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Liverpool FC",
-    "away": "Sunderland AFC",
+    "date": "2026-12-12",
+    "time": null,
+    "home": "SV Werder Bremen",
+    "away": "Bayer 04 Leverkusen",
     "round": "Matchday 13",
-    "competition": "ENG1"
+    "competition": "GER1"
    },
    {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Hull City AFC",
+    "date": "2026-12-12",
+    "time": null,
+    "home": "VfB Stuttgart",
+    "away": "1. FC Union Berlin",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "Borussia Dortmund",
+    "away": "FC Augsburg",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "Hamburger SV",
+    "away": "FC Schalke 04",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "1. FSV Mainz 05",
+    "away": "SC Freiburg",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "1. FC Köln",
+    "away": "RB Leipzig",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "TSG 1899 Hoffenheim",
+    "away": "FC Bayern München",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "Borussia Mönchengladbach",
+    "away": "Eintracht Frankfurt",
+    "round": "Matchday 13",
+    "competition": "GER1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Sunderland AFC",
     "away": "Nottingham Forest FC",
-    "round": "Matchday 13",
+    "round": "Matchday 15",
     "competition": "ENG1"
    },
    {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Chelsea FC",
-    "away": "Crystal Palace FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Aston Villa FC",
-    "away": "Everton FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Brentford FC",
-    "away": "Arsenal FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Coventry City FC",
-    "away": "Ipswich Town FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Manchester City FC",
-    "away": "Leeds United FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "Newcastle United FC",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Crystal Palace FC",
     "away": "Manchester United FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-02",
-    "time": "20:00",
-    "home": "AFC Bournemouth",
-    "away": "Brighton & Hove Albion FC",
-    "round": "Matchday 13",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Tottenham Hotspur FC",
-    "away": "Arsenal FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Manchester United FC",
-    "away": "Coventry City FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Leeds United FC",
-    "away": "Ipswich Town FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Newcastle United FC",
-    "away": "Sunderland AFC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Chelsea FC",
-    "away": "Liverpool FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Brentford FC",
-    "away": "Manchester City FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "AFC Bournemouth",
-    "away": "Hull City AFC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Aston Villa FC",
-    "away": "Crystal Palace FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Nottingham Forest FC",
-    "away": "Brighton & Hove Albion FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-05",
-    "time": "15:00",
-    "home": "Everton FC",
-    "away": "Fulham FC",
-    "round": "Matchday 14",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "CA Osasuna",
-    "away": "Elche CF",
     "round": "Matchday 15",
-    "competition": "ESP1"
+    "competition": "ENG1"
    },
    {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Sevilla FC",
-    "away": "Málaga CF",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Hull City AFC",
+    "away": "Tottenham Hotspur FC",
     "round": "Matchday 15",
-    "competition": "ESP1"
+    "competition": "ENG1"
    },
    {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Deportivo Alavés",
-    "away": "RCD Espanyol de Barcelona",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Everton FC",
     "round": "Matchday 15",
-    "competition": "ESP1"
+    "competition": "ENG1"
    },
    {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Club Atlético de Madrid",
-    "away": "Real Betis Balompié",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Ipswich Town FC",
+    "away": "Newcastle United FC",
     "round": "Matchday 15",
-    "competition": "ESP1"
+    "competition": "ENG1"
    },
    {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Real Racing Club de Santander",
-    "away": "RC Deportivo La Coruña",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Coventry City FC",
+    "away": "Aston Villa FC",
     "round": "Matchday 15",
-    "competition": "ESP1"
+    "competition": "ENG1"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Arsenal FC",
+    "away": "AFC Bournemouth",
+    "round": "Matchday 15",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Manchester City FC",
+    "away": "Chelsea FC",
+    "round": "Matchday 15",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Liverpool FC",
+    "away": "Leeds United FC",
+    "round": "Matchday 15",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": "15:00",
+    "home": "Fulham FC",
+    "away": "Brentford FC",
+    "round": "Matchday 15",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-13",
     "time": null,
-    "home": "FC Barcelona",
+    "home": "RCD Espanyol de Barcelona",
     "away": "RC Celta de Vigo",
-    "round": "Matchday 15",
+    "round": "Matchday 16",
     "competition": "ESP1"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "time": null,
-    "home": "Getafe CF",
-    "away": "Valencia CF",
-    "round": "Matchday 15",
+    "home": "Málaga CF",
+    "away": "FC Barcelona",
+    "round": "Matchday 16",
     "competition": "ESP1"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "time": null,
-    "home": "Athletic Club",
-    "away": "Real Madrid CF",
-    "round": "Matchday 15",
+    "home": "Real Madrid CF",
+    "away": "CA Osasuna",
+    "round": "Matchday 16",
     "competition": "ESP1"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
+    "time": null,
+    "home": "RC Deportivo La Coruña",
+    "away": "Athletic Club",
+    "round": "Matchday 16",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Levante UD",
+    "away": "Deportivo Alavés",
+    "round": "Matchday 16",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Elche CF",
+    "away": "Sevilla FC",
+    "round": "Matchday 16",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2026-12-13",
     "time": null,
     "home": "Villarreal CF",
-    "away": "Real Sociedad de Fútbol",
-    "round": "Matchday 15",
+    "away": "Rayo Vallecano de Madrid",
+    "round": "Matchday 16",
     "competition": "ESP1"
    },
    {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "time": null,
-    "home": "Rayo Vallecano de Madrid",
-    "away": "Levante UD",
-    "round": "Matchday 15",
+    "home": "Real Betis Balompié",
+    "away": "Real Racing Club de Santander",
+    "round": "Matchday 16",
     "competition": "ESP1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-13",
     "time": null,
-    "home": "ES Troyes AC",
-    "away": "Olympique Lyonnais",
-    "round": "Matchday 13",
+    "home": "Real Sociedad de Fútbol",
+    "away": "Getafe CF",
+    "round": "Matchday 16",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Club Atlético de Madrid",
+    "away": "Valencia CF",
+    "round": "Matchday 16",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2026-12-12",
+    "time": null,
+    "home": "OGC Nice",
+    "away": "Racing Club de Lens",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "AS Monaco FC",
-    "away": "Angers SCO",
-    "round": "Matchday 13",
+    "home": "Paris Saint-Germain FC",
+    "away": "Paris FC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "Racing Club de Lens",
-    "away": "Le Havre AC",
-    "round": "Matchday 13",
+    "home": "Angers SCO",
+    "away": "RC Strasbourg Alsace",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "Lille OSC",
-    "away": "AJ Auxerre",
-    "round": "Matchday 13",
+    "home": "Stade Brestois 29",
+    "away": "ES Troyes AC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "Olympique de Marseille",
-    "away": "OGC Nice",
-    "round": "Matchday 13",
+    "home": "Le Havre AC",
+    "away": "Le Mans FC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
     "home": "Stade Rennais FC 1901",
-    "away": "Stade Brestois 29",
-    "round": "Matchday 13",
+    "away": "AS Monaco FC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "Toulouse FC",
-    "away": "Paris Saint-Germain FC",
-    "round": "Matchday 13",
+    "home": "FC Lorient",
+    "away": "Lille OSC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
+    "date": "2026-12-12",
     "time": null,
-    "home": "RC Strasbourg Alsace",
-    "away": "FC Lorient",
-    "round": "Matchday 13",
+    "home": "AJ Auxerre",
+    "away": "Toulouse FC",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-05",
-    "time": null,
-    "home": "Paris FC",
-    "away": "Le Mans FC",
-    "round": "Matchday 13",
+    "date": "2026-12-13",
+    "time": "20:45",
+    "home": "Olympique Lyonnais",
+    "away": "Olympique de Marseille",
+    "round": "Matchday 14",
     "competition": "FRA1"
    },
    {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Genoa CFC",
-    "away": "Torino FC",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Juventus FC",
-    "away": "Udinese Calcio",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Frosinone Calcio",
-    "away": "FC Internazionale Milano",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Bologna FC 1909",
-    "away": "AS Roma",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "ACF Fiorentina",
-    "away": "Cagliari Calcio",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "SS Lazio",
-    "away": "Atalanta BC",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "AC Milan",
-    "away": "Parma Calcio 1913",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "Venezia FC",
-    "away": "US Sassuolo Calcio",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
-    "time": null,
-    "home": "AC Monza",
-    "away": "Como 1907",
-    "round": "Matchday 14",
-    "competition": "ITA1"
-   },
-   {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "time": null,
     "home": "SSC Napoli",
-    "away": "US Lecce",
-    "round": "Matchday 14",
+    "away": "AC Milan",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Como 1907",
+    "away": "Bologna FC 1909",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Udinese Calcio",
+    "away": "Frosinone Calcio",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "US Lecce",
+    "away": "US Sassuolo Calcio",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Parma Calcio 1913",
+    "away": "ACF Fiorentina",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Cagliari Calcio",
+    "away": "Venezia FC",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "FC Internazionale Milano",
+    "away": "Torino FC",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Juventus FC",
+    "away": "AC Monza",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "Atalanta BC",
+    "away": "Genoa CFC",
+    "round": "Matchday 15",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2026-12-13",
+    "time": null,
+    "home": "SS Lazio",
+    "away": "AS Roma",
+    "round": "Matchday 15",
     "competition": "ITA1"
    }
   ]
@@ -2675,8 +2595,8 @@
     "id": 11743836,
     "title": "Mapping of event identifiers to event names",
     "doi": "10.6084/m9.figshare.11743836.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "eventid2name.csv",
@@ -2689,8 +2609,8 @@
     "id": 11743818,
     "title": "Mapping of tag identifiers to tag names",
     "doi": "10.6084/m9.figshare.11743818.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "tags2name.csv",
@@ -2703,8 +2623,8 @@
     "id": 11473374,
     "title": "Data paper on soccer-logs",
     "doi": "10.6084/m9.figshare.11473374.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "data_paper_soccer_nsd.pdf",
@@ -2717,8 +2637,8 @@
     "id": 11473365,
     "title": "Plots replication code of Nature Scientific Data paper",
     "doi": "10.6084/m9.figshare.11473365.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "soccer_nsd_code.ipynb",
@@ -2731,8 +2651,8 @@
     "id": 9361148,
     "title": "PlayeRanks",
     "doi": "10.6084/m9.figshare.9361148.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "playerank.json",
@@ -2745,8 +2665,8 @@
     "id": 8082665,
     "title": "Referees",
     "doi": "10.6084/m9.figshare.8082665.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "referees.json",
@@ -2759,8 +2679,8 @@
     "id": 8082650,
     "title": "Coaches",
     "doi": "10.6084/m9.figshare.8082650.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "coaches.json",
@@ -2773,8 +2693,8 @@
     "id": 7765196,
     "title": "Players",
     "doi": "10.6084/m9.figshare.7765196.v3",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "players.json",
@@ -2787,8 +2707,8 @@
     "id": 7765310,
     "title": "Teams",
     "doi": "10.6084/m9.figshare.7765310.v3",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "teams.json",
@@ -2801,8 +2721,8 @@
     "id": 7765316,
     "title": "Competitions",
     "doi": "10.6084/m9.figshare.7765316.v4",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "competitions.json",
@@ -2815,8 +2735,8 @@
     "id": 7770599,
     "title": "Events",
     "doi": "10.6084/m9.figshare.7770599.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "events.zip",
@@ -2829,8 +2749,8 @@
     "id": 7770422,
     "title": "Matches",
     "doi": "10.6084/m9.figshare.7770422.v1",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license": null,
+    "license_url": null,
     "files": [
      {
       "name": "matches.zip",
@@ -3617,67 +3537,67 @@
   {
    "url": "https://api.figshare.com/v2/collections/4415000/articles?page_size=100",
    "status": 200,
-   "bytes": 9528
+   "bytes": 8808
   },
   {
    "url": "https://api.figshare.com/v2/articles/11743836",
    "status": 200,
-   "bytes": 4917
+   "bytes": 3825
   },
   {
    "url": "https://api.figshare.com/v2/articles/11743818",
    "status": 200,
-   "bytes": 4368
+   "bytes": 3795
   },
   {
    "url": "https://api.figshare.com/v2/articles/11473374",
    "status": 200,
-   "bytes": 5783
+   "bytes": 4535
   },
   {
    "url": "https://api.figshare.com/v2/articles/11473365",
    "status": 200,
-   "bytes": 4495
+   "bytes": 3402
   },
   {
    "url": "https://api.figshare.com/v2/articles/9361148",
    "status": 200,
-   "bytes": 5463
+   "bytes": 4263
   },
   {
    "url": "https://api.figshare.com/v2/articles/8082665",
    "status": 200,
-   "bytes": 4746
+   "bytes": 3797
   },
   {
    "url": "https://api.figshare.com/v2/articles/8082650",
    "status": 200,
-   "bytes": 4883
+   "bytes": 3934
   },
   {
    "url": "https://api.figshare.com/v2/articles/7765196",
    "status": 200,
-   "bytes": 5107
+   "bytes": 4298
   },
   {
    "url": "https://api.figshare.com/v2/articles/7765310",
    "status": 200,
-   "bytes": 4493
+   "bytes": 3684
   },
   {
    "url": "https://api.figshare.com/v2/articles/7765316",
    "status": 200,
-   "bytes": 4758
+   "bytes": 3949
   },
   {
    "url": "https://api.figshare.com/v2/articles/7770599",
    "status": 200,
-   "bytes": 5983
+   "bytes": 5034
   },
   {
    "url": "https://api.figshare.com/v2/articles/7770422",
    "status": 200,
-   "bytes": 7087
+   "bytes": 6434
   },
   {
    "url": "https://api.github.com/robots.txt",
