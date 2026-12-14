@@ -1,6 +1,6 @@
 {
  "name": "statsbomb",
- "finished_utc": "2026-12-07T16:06:09Z",
+ "finished_utc": "2026-12-14T21:37:41Z",
  "runs": [
   {
    "source": "openfootball",
@@ -14,8 +14,8 @@
     "skipped": 0,
     "files_imported": 96
    },
-   "next_run_utc": "2026-12-08T03:32:15Z",
-   "seconds": 202
+   "next_run_utc": "2026-12-15T09:03:38Z",
+   "seconds": 203
   },
   {
    "source": "wyscout_public",
@@ -73,8 +73,8 @@
      "Foul / Violent Foul": 74
     }
    },
-   "next_run_utc": "2026-12-08T03:32:49Z",
-   "seconds": 34
+   "next_run_utc": "2026-12-15T09:04:19Z",
+   "seconds": 41
   },
   {
    "source": "statsbomb_open",
@@ -87,15 +87,15 @@
     "events_imported": 1953,
     "match_inserted": 283
    },
-   "next_run_utc": "2026-12-08T04:06:09Z",
-   "seconds": 2000
+   "next_run_utc": "2026-12-15T09:37:41Z",
+   "seconds": 2002
   }
  ],
  "operational": {
   "max_age_days": 450,
   "operative_min": 100,
   "limited_min": 20,
-  "as_of_utc": "2026-12-07T16:06:09Z",
+  "as_of_utc": "2026-12-14T21:37:41Z",
   "competitions": [
    {
     "competition": "UCL",
@@ -103,10 +103,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "188 matcher med värde de senaste 450 dagarna.",
+      "reason": "170 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 188,
-      "recent_any": 188,
+      "recent_allowed": 170,
+      "recent_any": 170,
       "total_allowed": 1985,
       "last_allowed": "2026-05-06T19:00:00Z",
       "last_any": "2026-05-06T19:00:00Z",
@@ -237,10 +237,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "367 matcher med värde de senaste 450 dagarna.",
+      "reason": "356 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 367,
-      "recent_any": 367,
+      "recent_allowed": 356,
+      "recent_any": 356,
       "total_allowed": 6098,
       "last_allowed": "2026-09-20T15:30:00Z",
       "last_any": "2026-09-20T15:30:00Z",
@@ -309,15 +309,15 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "395 matcher med värde de senaste 450 dagarna.",
+      "reason": "382 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 395,
-      "recent_any": 395,
-      "total_allowed": 5359,
+      "recent_allowed": 382,
+      "recent_any": 382,
+      "total_allowed": 5369,
       "last_allowed": "2026-09-20T19:00:00Z",
       "last_any": "2026-09-20T19:00:00Z",
       "by_source": {
-       "OpenFootball (football.json, champions-league, europe m.fl.)": 5359,
+       "OpenFootball (football.json, champions-league, europe m.fl.)": 5369,
        "StatsBomb Open Data (Hudl)": 867,
        "Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare)": 380
       }
@@ -381,10 +381,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "304 matcher med värde de senaste 450 dagarna.",
+      "reason": "295 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 304,
-      "recent_any": 304,
+      "recent_allowed": 295,
+      "recent_any": 295,
       "total_allowed": 4917,
       "last_allowed": "2026-09-20T17:30:00Z",
       "last_any": "2026-09-20T17:30:00Z",
@@ -453,10 +453,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "374 matcher med värde de senaste 450 dagarna.",
+      "reason": "363 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 374,
-      "recent_any": 374,
+      "recent_allowed": 363,
+      "recent_any": 363,
       "total_allowed": 4944,
       "last_allowed": "2026-09-20T18:45:00Z",
       "last_any": "2026-09-20T18:45:00Z",
@@ -525,10 +525,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "294 matcher med värde de senaste 450 dagarna.",
+      "reason": "283 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 294,
-      "recent_any": 294,
+      "recent_allowed": 283,
+      "recent_any": 283,
       "total_allowed": 4254,
       "last_allowed": "2026-09-20T18:45:00Z",
       "last_any": "2026-09-20T18:45:00Z",
@@ -1383,11 +1383,11 @@
    "comp": "ESP1",
    "season": "2024/25",
    "matches": 380,
-   "finished": 370,
+   "finished": 380,
    "first": "2024-08-15",
    "last": "2025-05-25",
    "results": {
-    "openfootball": 370
+    "openfootball": 380
    }
   },
   {
@@ -2837,7 +2837,7 @@
   "openfootball": {
    "n": 102,
    "failed": 0,
-   "bytes": 8232339
+   "bytes": 8233317
   },
   "statsbomb_open": {
    "n": 2000,
@@ -3742,7 +3742,7 @@
     "2019/20",
     "2020/21"
    ],
-   "n_targets": 4763,
+   "n_targets": 4773,
    "V2": {
     "by_season": {
      "1973/1974": {
@@ -4507,18 +4507,18 @@
      },
      "2024/25": {
       "1x2": {
-       "n": 370,
-       "brier": 0.5881537070199281,
-       "logloss": 0.9882531335232907,
-       "hit_rate": 0.527027027027027
+       "n": 380,
+       "brier": 0.585994745110543,
+       "logloss": 0.9853282821290036,
+       "hit_rate": 0.5263157894736842
       },
       "goals": {
-       "n": 740,
-       "mae": 0.8311895211375195,
-       "rmse": 1.0774519324281624,
-       "bias": 0.0014035032494751048,
-       "coverage": 0.9472972972972973,
-       "coverage_n": 740
+       "n": 760,
+       "mae": 0.8337051270739638,
+       "rmse": 1.0787868505580607,
+       "bias": 0.00027436708170398675,
+       "coverage": 0.9447368421052632,
+       "coverage_n": 760
       },
       "shots": {
        "n": 0,
@@ -4548,16 +4548,16 @@
      "2025/26": {
       "1x2": {
        "n": 365,
-       "brier": 0.5837354868643301,
-       "logloss": 0.984665028451081,
-       "hit_rate": 0.536986301369863
+       "brier": 0.5818007363864428,
+       "logloss": 0.9812374520714606,
+       "hit_rate": 0.5452054794520548
       },
       "goals": {
        "n": 730,
-       "mae": 0.8163127143149698,
-       "rmse": 1.029162578565338,
-       "bias": -0.0016511711666404015,
-       "coverage": 0.958904109589041,
+       "mae": 0.8156838471916082,
+       "rmse": 1.0299041646233473,
+       "bias": -0.0003314472680361746,
+       "coverage": 0.9575342465753425,
        "coverage_n": 730
       },
       "shots": {
@@ -4588,18 +4588,18 @@
     },
     "all": {
      "1x2": {
-      "n": 4529,
-      "brier": 0.5877207800021902,
-      "logloss": 0.9866725170221519,
-      "hit_rate": 0.5239567233384853
+      "n": 4539,
+      "brier": 0.5873854065323031,
+      "logloss": 0.9861555082661749,
+      "hit_rate": 0.5245648821326283
      },
      "goals": {
-      "n": 9058,
-      "mae": 0.8990287835309408,
-      "rmse": 1.151998408136697,
-      "bias": -0.008496302606240286,
-      "coverage": 0.9389489953632149,
-      "coverage_n": 9058
+      "n": 9078,
+      "mae": 0.8990393587968336,
+      "rmse": 1.1519973717981118,
+      "bias": -0.008462897552749503,
+      "coverage": 0.9386428728794889,
+      "coverage_n": 9078
      },
      "shots": {
       "n": 790,
@@ -5391,18 +5391,18 @@
      },
      "2024/25": {
       "1x2": {
-       "n": 370,
-       "brier": 0.5790486251664557,
-       "logloss": 0.9756487620410946,
-       "hit_rate": 0.527027027027027
+       "n": 380,
+       "brier": 0.5772514609877757,
+       "logloss": 0.9730912946405668,
+       "hit_rate": 0.5289473684210526
       },
       "goals": {
-       "n": 740,
-       "mae": 0.8141544441264252,
-       "rmse": 1.0582152625789198,
-       "bias": -0.02904621246777389,
+       "n": 760,
+       "mae": 0.8157745457259736,
+       "rmse": 1.0587382784053554,
+       "bias": -0.03042766255871978,
        "coverage": 0.95,
-       "coverage_n": 740
+       "coverage_n": 760
       },
       "shots": {
        "n": 0,
@@ -5432,16 +5432,16 @@
      "2025/26": {
       "1x2": {
        "n": 365,
-       "brier": 0.5714680815648348,
-       "logloss": 0.9662182544761199,
-       "hit_rate": 0.5534246575342465
+       "brier": 0.5706380033708558,
+       "logloss": 0.9649169769469478,
+       "hit_rate": 0.5561643835616439
       },
       "goals": {
        "n": 730,
-       "mae": 0.7905313066008444,
-       "rmse": 1.0194372966733256,
-       "bias": -0.07699431189058614,
-       "coverage": 0.9493150684931507,
+       "mae": 0.7906397480420277,
+       "rmse": 1.0191913490703917,
+       "bias": -0.07643380178148308,
+       "coverage": 0.947945205479452,
        "coverage_n": 730
       },
       "shots": {
@@ -5472,18 +5472,18 @@
     },
     "all": {
      "1x2": {
-      "n": 4529,
-      "brier": 0.5756309481934475,
-      "logloss": 0.9685264232004213,
-      "hit_rate": 0.5356590858909251
+      "n": 4539,
+      "brier": 0.5754212711370539,
+      "logloss": 0.9682233651431527,
+      "hit_rate": 0.536021150033047
      },
      "goals": {
-      "n": 9058,
-      "mae": 0.8796801187251618,
-      "rmse": 1.1254330973713453,
-      "bias": -0.006450096192155768,
-      "coverage": 0.944137778759108,
-      "coverage_n": 9058
+      "n": 9078,
+      "mae": 0.8796801105709149,
+      "rmse": 1.1253126922935395,
+      "bias": -0.006570458828748187,
+      "coverage": 0.9440405375633399,
+      "coverage_n": 9078
      },
      "shots": {
       "n": 790,
@@ -6275,18 +6275,18 @@
      },
      "2024/25": {
       "1x2": {
-       "n": 370,
-       "brier": 0.6470821271974966,
-       "logloss": 1.0701456163187126,
-       "hit_rate": 0.44594594594594594
+       "n": 380,
+       "brier": 0.6475733888744258,
+       "logloss": 1.070854874121301,
+       "hit_rate": 0.44473684210526315
       },
       "goals": {
-       "n": 740,
-       "mae": 0.902414843929218,
-       "rmse": 1.157952437926068,
-       "bias": 0.01963886592221202,
-       "coverage": 0.9486486486486486,
-       "coverage_n": 740
+       "n": 760,
+       "mae": 0.9080240387461521,
+       "rmse": 1.1625501723795886,
+       "bias": 0.018519498697149302,
+       "coverage": 0.9473684210526315,
+       "coverage_n": 760
       },
       "shots": {
        "n": 0,
@@ -6316,15 +6316,15 @@
      "2025/26": {
       "1x2": {
        "n": 365,
-       "brier": 0.6222461345681243,
-       "logloss": 1.0349145051688848,
+       "brier": 0.622265288570646,
+       "logloss": 1.0349419780865488,
        "hit_rate": 0.5095890410958904
       },
       "goals": {
        "n": 730,
-       "mae": 0.850267930571217,
-       "rmse": 1.0780035618476074,
-       "bias": -0.07347687317426176,
+       "mae": 0.8503196619556502,
+       "rmse": 1.0780116274091511,
+       "bias": -0.07343628697928054,
        "coverage": 0.9561643835616438,
        "coverage_n": 730
       },
@@ -6356,18 +6356,18 @@
     },
     "all": {
      "1x2": {
-      "n": 4529,
-      "brier": 0.6413789974727669,
-      "logloss": 1.0622921582639215,
-      "hit_rate": 0.46301611834842127
+      "n": 4539,
+      "brier": 0.6414342303314144,
+      "logloss": 1.0623710479225421,
+      "hit_rate": 0.462877285745759
      },
      "goals": {
-      "n": 9058,
-      "mae": 0.9635821255759587,
-      "rmse": 1.2290161739083025,
-      "bias": 0.027758569055503286,
-      "coverage": 0.9393905939500994,
-      "coverage_n": 9058
+      "n": 9078,
+      "mae": 0.9639211216476232,
+      "rmse": 1.2292280689733293,
+      "bias": 0.027650231841207504,
+      "coverage": 0.9393038114122053,
+      "coverage_n": 9078
      },
      "shots": {
       "n": 790,

@@ -1,4 +1,4 @@
-# Hämtad data – statsbomb (2026-12-07T16:06:09Z)
+# Hämtad data – statsbomb (2026-12-14T21:37:41Z)
 
 Siffrorna är räknade ur databasen som byggdes av appens egna källadaptrar i GitHub Actions.
 
@@ -6,9 +6,9 @@ Siffrorna är räknade ur databasen som byggdes av appens egna källadaptrar i G
 
 | Källa | Status | Tid (s) | Resultat |
 |---|---|---|---|
-| openfootball | ok | 202 | {"files_in_scope": 96, "inserted": 30225, "updated": 0, "unchanged": 0, "skipped": 0, "files_imported": 96} |
-| wyscout_public | ok | 34 | {"matches_in_source": 1826, "teams_linked_ENG1": 20, "teams_unlinked": 0, "link_conflicts": 0, "teams_linked_FRA1": 20, "teams_linked_GER1": 18, "teams_linked_ITA1": 20, "teams_linked_ESP1": 20, "match_unchanged": 1803, "match_updated": 23, "teamstats_inserted": 3652, "lineups": 3652} |
-| statsbomb_open | blocked – Dygnskvoten för StatsBomb Open Data (Hudl) (2000 anrop) är förbrukad – hämtningen fortsätter automatiskt nästa dygn. | 2000 | {"teams_linked": 119, "matches_todo": 2187, "match_updated": 1671, "events_imported": 1953, "match_inserted": 283} |
+| openfootball | ok | 203 | {"files_in_scope": 96, "inserted": 30225, "updated": 0, "unchanged": 0, "skipped": 0, "files_imported": 96} |
+| wyscout_public | ok | 41 | {"matches_in_source": 1826, "teams_linked_ENG1": 20, "teams_unlinked": 0, "link_conflicts": 0, "teams_linked_FRA1": 20, "teams_linked_GER1": 18, "teams_linked_ITA1": 20, "teams_linked_ESP1": 20, "match_unchanged": 1803, "match_updated": 23, "teamstats_inserted": 3652, "lineups": 3652} |
+| statsbomb_open | blocked – Dygnskvoten för StatsBomb Open Data (Hudl) (2000 anrop) är förbrukad – hämtningen fortsätter automatiskt nästa dygn. | 2002 | {"teams_linked": 119, "matches_todo": 2187, "match_updated": 1671, "events_imported": 1953, "match_inserted": 283} |
 
 Händelsetyper i wyscout_public (topp 40):
 
@@ -55,7 +55,7 @@ Fönster: 450 dagar. Operativ = minst 100 matcher med värde från en källa som
 
 | Tävling | Mått | Status | Matcher i fönstret | Totalt (tillåtet) | Senaste | Källor |
 |---|---|---|---|---|---|---|
-| UCL | Mål / 1X2 | operativ | 188 | 1985 | 2026-05-06 | OpenFootball (football.json, champions-league, europe m.fl.): 1985, StatsBomb Open Data (Hudl): 14 |
+| UCL | Mål / 1X2 | operativ | 170 | 1985 | 2026-05-06 | OpenFootball (football.json, champions-league, europe m.fl.): 1985, StatsBomb Open Data (Hudl): 14 |
 | UCL | Hörnor | saknas | 0 | 0 | – | StatsBomb Open Data (Hudl): 18 |
 | UCL | Skott | saknas | 0 | 0 | – | StatsBomb Open Data (Hudl): 18 |
 | UCL | Skott på mål | saknas | 0 | 0 | – | StatsBomb Open Data (Hudl): 18 |
@@ -63,23 +63,23 @@ Fönster: 450 dagar. Operativ = minst 100 matcher med värde från en källa som
 | SWE1 | Hörnor | saknas | 0 | 0 | – | – |
 | SWE1 | Skott | saknas | 0 | 0 | – | – |
 | SWE1 | Skott på mål | saknas | 0 | 0 | – | – |
-| ENG1 | Mål / 1X2 | operativ | 367 | 6098 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 6098, StatsBomb Open Data (Hudl): 418, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
+| ENG1 | Mål / 1X2 | operativ | 356 | 6098 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 6098, StatsBomb Open Data (Hudl): 418, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ENG1 | Hörnor | inaktuell | 0 | 380 | 2018-05-13 | StatsBomb Open Data (Hudl): 418, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ENG1 | Skott | inaktuell | 0 | 380 | 2018-05-13 | StatsBomb Open Data (Hudl): 418, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ENG1 | Skott på mål | inaktuell | 0 | 380 | 2018-05-13 | StatsBomb Open Data (Hudl): 418, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
-| ESP1 | Mål / 1X2 | operativ | 395 | 5359 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 5359, StatsBomb Open Data (Hudl): 867, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
+| ESP1 | Mål / 1X2 | operativ | 382 | 5369 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 5369, StatsBomb Open Data (Hudl): 867, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ESP1 | Hörnor | inaktuell | 0 | 380 | 2018-05-20 | StatsBomb Open Data (Hudl): 867, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ESP1 | Skott | inaktuell | 0 | 380 | 2018-05-20 | StatsBomb Open Data (Hudl): 867, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | ESP1 | Skott på mål | inaktuell | 0 | 380 | 2018-05-20 | StatsBomb Open Data (Hudl): 867, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
-| GER1 | Mål / 1X2 | operativ | 304 | 4917 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4917, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 306, StatsBomb Open Data (Hudl): 68 |
+| GER1 | Mål / 1X2 | operativ | 295 | 4917 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4917, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 306, StatsBomb Open Data (Hudl): 68 |
 | GER1 | Hörnor | inaktuell | 0 | 306 | 2018-05-12 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 306, StatsBomb Open Data (Hudl): 68 |
 | GER1 | Skott | inaktuell | 0 | 306 | 2018-05-12 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 306, StatsBomb Open Data (Hudl): 68 |
 | GER1 | Skott på mål | inaktuell | 0 | 306 | 2018-05-12 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 306, StatsBomb Open Data (Hudl): 68 |
-| ITA1 | Mål / 1X2 | operativ | 374 | 4944 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4944, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380, StatsBomb Open Data (Hudl): 147 |
+| ITA1 | Mål / 1X2 | operativ | 363 | 4944 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4944, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380, StatsBomb Open Data (Hudl): 147 |
 | ITA1 | Hörnor | inaktuell | 0 | 380 | 2018-05-20 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380, StatsBomb Open Data (Hudl): 147 |
 | ITA1 | Skott | inaktuell | 0 | 380 | 2018-05-20 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380, StatsBomb Open Data (Hudl): 147 |
 | ITA1 | Skott på mål | inaktuell | 0 | 380 | 2018-05-20 | Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380, StatsBomb Open Data (Hudl): 147 |
-| FRA1 | Mål / 1X2 | operativ | 294 | 4254 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4254, StatsBomb Open Data (Hudl): 435, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
+| FRA1 | Mål / 1X2 | operativ | 283 | 4254 | 2026-09-20 | OpenFootball (football.json, champions-league, europe m.fl.): 4254, StatsBomb Open Data (Hudl): 435, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | FRA1 | Hörnor | inaktuell | 0 | 380 | 2018-05-19 | StatsBomb Open Data (Hudl): 435, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | FRA1 | Skott | inaktuell | 0 | 380 | 2018-05-19 | StatsBomb Open Data (Hudl): 435, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
 | FRA1 | Skott på mål | inaktuell | 0 | 380 | 2018-05-19 | StatsBomb Open Data (Hudl): 435, Wyscout öppna händelsedata (Pappalardo m.fl. 2019, figshare): 380 |
@@ -127,7 +127,7 @@ Fönster: 450 dagar. Operativ = minst 100 matcher med värde från en källa som
 | ESP1 | 2021/22 | 380 | 380 | openfootball: 380 | – | – | – | – |
 | ESP1 | 2022/23 | 380 | 380 | openfootball: 380 | – | – | – | – |
 | ESP1 | 2023/24 | 380 | 380 | openfootball: 380 | – | – | – | – |
-| ESP1 | 2024/25 | 380 | 370 | openfootball: 370 | – | – | – | – |
+| ESP1 | 2024/25 | 380 | 380 | openfootball: 380 | – | – | – | – |
 | ESP1 | 2025/26 | 380 | 365 | openfootball: 365 | – | – | – | – |
 | ESP1 | 2026/27 | 380 | 64 | openfootball: 64 | – | – | – | – |
 | FRA1 | 2014/15 | 380 | 380 | openfootball: 380 | – | – | – | – |
@@ -320,11 +320,11 @@ Lag som skapades av händelsekällor (ej kopplade):
 | ESP1 | 2023/24 | V2 | 380 | 0,593 | 0,993 | – | – | – |
 | ESP1 | 2023/24 | V3 | 380 | 0,574 | 0,966 | – | – | – |
 | ESP1 | 2023/24 | BASE | 380 | 0,651 | 1,077 | – | – | – |
-| ESP1 | 2024/25 | V2 | 370 | 0,588 | 0,988 | – | – | – |
-| ESP1 | 2024/25 | V3 | 370 | 0,579 | 0,976 | – | – | – |
-| ESP1 | 2024/25 | BASE | 370 | 0,647 | 1,070 | – | – | – |
-| ESP1 | 2025/26 | V2 | 365 | 0,584 | 0,985 | – | – | – |
-| ESP1 | 2025/26 | V3 | 365 | 0,571 | 0,966 | – | – | – |
+| ESP1 | 2024/25 | V2 | 380 | 0,586 | 0,985 | – | – | – |
+| ESP1 | 2024/25 | V3 | 380 | 0,577 | 0,973 | – | – | – |
+| ESP1 | 2024/25 | BASE | 380 | 0,648 | 1,071 | – | – | – |
+| ESP1 | 2025/26 | V2 | 365 | 0,582 | 0,981 | – | – | – |
+| ESP1 | 2025/26 | V3 | 365 | 0,571 | 0,965 | – | – | – |
 | ESP1 | 2025/26 | BASE | 365 | 0,622 | 1,035 | – | – | – |
 | GER1 | 2015/16 | V2 | 310 | 0,607 | 1,013 | – | – | – |
 | GER1 | 2015/16 | V3 | 310 | 0,587 | 0,984 | – | – | – |
