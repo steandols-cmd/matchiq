@@ -1,6 +1,6 @@
 {
  "name": "statsbomb",
- "finished_utc": "2026-12-21T12:33:51Z",
+ "finished_utc": "2026-12-28T13:52:53Z",
  "runs": [
   {
    "source": "openfootball",
@@ -14,7 +14,7 @@
     "skipped": 0,
     "files_imported": 96
    },
-   "next_run_utc": "2026-12-21T23:59:53Z",
+   "next_run_utc": "2026-12-29T01:16:56Z",
    "seconds": 202
   },
   {
@@ -73,8 +73,8 @@
      "Foul / Violent Foul": 74
     }
    },
-   "next_run_utc": "2026-12-22T00:00:30Z",
-   "seconds": 37
+   "next_run_utc": "2026-12-29T01:17:36Z",
+   "seconds": 40
   },
   {
    "source": "statsbomb_open",
@@ -87,15 +87,15 @@
     "events_imported": 1953,
     "match_inserted": 283
    },
-   "next_run_utc": "2026-12-22T00:33:51Z",
-   "seconds": 2002
+   "next_run_utc": "2026-12-29T01:52:53Z",
+   "seconds": 2116
   }
  ],
  "operational": {
   "max_age_days": 450,
   "operative_min": 100,
   "limited_min": 20,
-  "as_of_utc": "2026-12-21T12:33:51Z",
+  "as_of_utc": "2026-12-28T13:52:53Z",
   "competitions": [
    {
     "competition": "UCL",
@@ -103,10 +103,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "170 matcher med värde de senaste 450 dagarna.",
+      "reason": "152 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 170,
-      "recent_any": 170,
+      "recent_allowed": 152,
+      "recent_any": 152,
       "total_allowed": 1985,
       "last_allowed": "2026-05-06T19:00:00Z",
       "last_any": "2026-05-06T19:00:00Z",
@@ -237,10 +237,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "353 matcher med värde de senaste 450 dagarna.",
+      "reason": "342 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 353,
-      "recent_any": 353,
+      "recent_allowed": 342,
+      "recent_any": 342,
       "total_allowed": 6098,
       "last_allowed": "2026-09-20T15:30:00Z",
       "last_any": "2026-09-20T15:30:00Z",
@@ -309,10 +309,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "368 matcher med värde de senaste 450 dagarna.",
+      "reason": "358 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 368,
-      "recent_any": 368,
+      "recent_allowed": 358,
+      "recent_any": 358,
       "total_allowed": 5369,
       "last_allowed": "2026-09-20T19:00:00Z",
       "last_any": "2026-09-20T19:00:00Z",
@@ -381,10 +381,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "291 matcher med värde de senaste 450 dagarna.",
+      "reason": "279 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 291,
-      "recent_any": 291,
+      "recent_allowed": 279,
+      "recent_any": 279,
       "total_allowed": 4917,
       "last_allowed": "2026-09-20T17:30:00Z",
       "last_any": "2026-09-20T17:30:00Z",
@@ -453,10 +453,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "358 matcher med värde de senaste 450 dagarna.",
+      "reason": "346 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 358,
-      "recent_any": 358,
+      "recent_allowed": 346,
+      "recent_any": 346,
       "total_allowed": 4944,
       "last_allowed": "2026-09-20T18:45:00Z",
       "last_any": "2026-09-20T18:45:00Z",
@@ -525,10 +525,10 @@
      "goals": {
       "label": "Mål / 1X2",
       "status": "operativ",
-      "reason": "277 matcher med värde de senaste 450 dagarna.",
+      "reason": "270 matcher med värde de senaste 450 dagarna.",
       "needs": [],
-      "recent_allowed": 277,
-      "recent_any": 277,
+      "recent_allowed": 270,
+      "recent_any": 270,
       "total_allowed": 4254,
       "last_allowed": "2026-09-20T18:45:00Z",
       "last_any": "2026-09-20T18:45:00Z",
