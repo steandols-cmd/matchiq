@@ -1,4 +1,4 @@
-# Källinventering (2026-12-21T11:50:33Z)
+# Källinventering (2026-12-28T13:07:59Z)
 
 Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py` i GitHub Actions.
 
@@ -107,20 +107,59 @@ Allt nedan är räknat ur källornas egna filer av `scripts/inventera_kallor.py`
 
 Repon i organisationen: 36. Fel: inga
 
-### Matcher idag och kommande 7 dagar enligt OpenFootball (10 st)
+### Matcher idag och kommande 7 dagar enligt OpenFootball (49 st)
 
 | Datum | Tid (lokal) | Tävling | Hemma | Borta | Omgång |
 |---|---|---|---|---|---|
-| 2026-12-26 | 12:30 | ENG1 | Aston Villa FC | Leeds United FC | Matchday 17 |
-| 2026-12-26 | 15:00 | ENG1 | Everton FC | Sunderland AFC | Matchday 17 |
-| 2026-12-26 | 15:00 | ENG1 | Fulham FC | Brighton & Hove Albion FC | Matchday 17 |
-| 2026-12-26 | 15:00 | ENG1 | Tottenham Hotspur FC | AFC Bournemouth | Matchday 17 |
-| 2026-12-26 | 15:00 | ENG1 | Ipswich Town FC | Brentford FC | Matchday 17 |
-| 2026-12-26 | 17:30 | ENG1 | Hull City AFC | Liverpool FC | Matchday 17 |
-| 2026-12-26 | 20:00 | ENG1 | Newcastle United FC | Manchester City FC | Matchday 17 |
-| 2026-12-27 | 14:00 | ENG1 | Coventry City FC | Chelsea FC | Matchday 17 |
-| 2026-12-27 | 16:30 | ENG1 | Manchester United FC | Nottingham Forest FC | Matchday 17 |
-| 2026-12-27 | 19:00 | ENG1 | Crystal Palace FC | Arsenal FC | Matchday 17 |
+| 2026-12-29 | 19:30 | ENG1 | Hull City AFC | Leeds United FC | Matchday 18 |
+| 2026-12-29 | 19:30 | ENG1 | Tottenham Hotspur FC | Brighton & Hove Albion FC | Matchday 18 |
+| 2026-12-29 | 20:15 | ENG1 | Everton FC | Manchester City FC | Matchday 18 |
+| 2026-12-30 | 19:30 | ENG1 | Fulham FC | Arsenal FC | Matchday 18 |
+| 2026-12-30 | 19:30 | ENG1 | Coventry City FC | Brentford FC | Matchday 18 |
+| 2026-12-30 | 19:30 | ENG1 | Newcastle United FC | Nottingham Forest FC | Matchday 18 |
+| 2026-12-30 | 19:30 | ENG1 | Manchester United FC | Sunderland AFC | Matchday 18 |
+| 2026-12-30 | 19:30 | ENG1 | Crystal Palace FC | AFC Bournemouth | Matchday 18 |
+| 2026-12-30 | 20:15 | ENG1 | Aston Villa FC | Liverpool FC | Matchday 18 |
+| 2026-12-30 | 20:15 | ENG1 | Ipswich Town FC | Chelsea FC | Matchday 18 |
+| 2027-01-01 | 20:00 | ENG1 | Leeds United FC | Everton FC | Matchday 19 |
+| 2027-01-02 | – | FRA1 | Le Mans FC | Olympique Lyonnais | Matchday 15 |
+| 2027-01-02 | – | FRA1 | Stade Brestois 29 | Olympique de Marseille | Matchday 15 |
+| 2027-01-02 | – | FRA1 | ES Troyes AC | Stade Rennais FC 1901 | Matchday 15 |
+| 2027-01-02 | – | FRA1 | Toulouse FC | Angers SCO | Matchday 15 |
+| 2027-01-02 | – | FRA1 | AS Monaco FC | OGC Nice | Matchday 15 |
+| 2027-01-02 | – | FRA1 | Paris FC | Le Havre AC | Matchday 15 |
+| 2027-01-02 | – | FRA1 | FC Lorient | AJ Auxerre | Matchday 15 |
+| 2027-01-02 | – | FRA1 | Lille OSC | RC Strasbourg Alsace | Matchday 15 |
+| 2027-01-02 | 12:30 | ENG1 | Brighton & Hove Albion FC | Manchester United FC | Matchday 19 |
+| 2027-01-02 | 15:00 | ENG1 | Brentford FC | Crystal Palace FC | Matchday 19 |
+| 2027-01-02 | 15:00 | ENG1 | Arsenal FC | Ipswich Town FC | Matchday 19 |
+| 2027-01-02 | 15:00 | ENG1 | Sunderland AFC | Hull City AFC | Matchday 19 |
+| 2027-01-02 | 15:00 | ENG1 | Liverpool FC | Coventry City FC | Matchday 19 |
+| 2027-01-02 | 15:00 | ENG1 | Nottingham Forest FC | Fulham FC | Matchday 19 |
+| 2027-01-02 | 17:30 | ENG1 | AFC Bournemouth | Aston Villa FC | Matchday 19 |
+| 2027-01-03 | – | ESP1 | Real Madrid CF | Getafe CF | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Real Sociedad de Fútbol | CA Osasuna | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Levante UD | Valencia CF | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Real Racing Club de Santander | Athletic Club | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Málaga CF | Elche CF | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Real Betis Balompié | Deportivo Alavés | Matchday 18 |
+| 2027-01-03 | – | ESP1 | RC Celta de Vigo | RC Deportivo La Coruña | Matchday 18 |
+| 2027-01-03 | – | ESP1 | RCD Espanyol de Barcelona | FC Barcelona | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Villarreal CF | Sevilla FC | Matchday 18 |
+| 2027-01-03 | – | ESP1 | Rayo Vallecano de Madrid | Club Atlético de Madrid | Matchday 18 |
+| 2027-01-03 | – | ITA1 | Udinese Calcio | Atalanta BC | Matchday 17 |
+| 2027-01-03 | – | ITA1 | Como 1907 | US Lecce | Matchday 17 |
+| 2027-01-03 | – | ITA1 | AS Roma | Frosinone Calcio | Matchday 17 |
+| 2027-01-03 | – | ITA1 | Parma Calcio 1913 | SSC Napoli | Matchday 17 |
+| 2027-01-03 | – | ITA1 | Cagliari Calcio | Genoa CFC | Matchday 17 |
+| 2027-01-03 | – | ITA1 | Torino FC | Venezia FC | Matchday 17 |
+| 2027-01-03 | – | ITA1 | AC Monza | AC Milan | Matchday 17 |
+| 2027-01-03 | – | ITA1 | FC Internazionale Milano | US Sassuolo Calcio | Matchday 17 |
+| 2027-01-03 | – | ITA1 | Bologna FC 1909 | Juventus FC | Matchday 17 |
+| 2027-01-03 | – | ITA1 | ACF Fiorentina | SS Lazio | Matchday 17 |
+| 2027-01-03 | 14:00 | ENG1 | Chelsea FC | Newcastle United FC | Matchday 19 |
+| 2027-01-03 | 16:30 | ENG1 | Manchester City FC | Tottenham Hotspur FC | Matchday 19 |
+| 2027-01-03 | 20:45 | FRA1 | Racing Club de Lens | Paris Saint-Germain FC | Matchday 15 |
 
 ## StatsBomb Open Data
 

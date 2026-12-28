@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-21T11:50:33Z",
+ "generated_utc": "2026-12-28T13:07:59Z",
  "openfootball": {
   "repos": {
    "clubs": {
@@ -29,7 +29,7 @@
    },
    "england": {
     "default_branch": "master",
-    "pushed_at": "2026-12-11T14:57:23Z",
+    "pushed_at": "2026-12-25T15:26:05Z",
     "license": "CC0-1.0"
    },
    "north-america-gold-cup": {
@@ -128,12 +128,12 @@
    },
    "spec": {
     "default_branch": "master",
-    "pushed_at": "2026-11-24T14:31:34Z",
+    "pushed_at": "2026-12-25T17:59:11Z",
     "license": "CC0-1.0"
    },
    "world": {
     "default_branch": "master",
-    "pushed_at": "2026-12-15T04:14:45Z",
+    "pushed_at": "2026-12-26T20:53:26Z",
     "license": "CC0-1.0"
    },
    "docs": {
@@ -163,7 +163,7 @@
    },
    "awesome-football": {
     "default_branch": "master",
-    "pushed_at": "2026-12-15T13:48:28Z",
+    "pushed_at": "2026-12-25T15:18:43Z",
     "license": null
    },
    "league-starter": {
@@ -173,7 +173,7 @@
    },
    "football.json": {
     "default_branch": "master",
-    "pushed_at": "2026-12-15T14:05:33Z",
+    "pushed_at": "2026-12-22T17:39:02Z",
     "license": "CC0-1.0",
     "n_files": 294,
     "truncated": false
@@ -1566,84 +1566,396 @@
   "errors": [],
   "upcoming": [
    {
-    "date": "2026-12-26",
-    "time": "12:30",
-    "home": "Aston Villa FC",
-    "away": "Leeds United FC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-26",
-    "time": "15:00",
-    "home": "Everton FC",
-    "away": "Sunderland AFC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-26",
-    "time": "15:00",
-    "home": "Fulham FC",
-    "away": "Brighton & Hove Albion FC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-26",
-    "time": "15:00",
-    "home": "Tottenham Hotspur FC",
-    "away": "AFC Bournemouth",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-26",
-    "time": "15:00",
-    "home": "Ipswich Town FC",
-    "away": "Brentford FC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-26",
-    "time": "17:30",
+    "date": "2026-12-29",
+    "time": "19:30",
     "home": "Hull City AFC",
-    "away": "Liverpool FC",
-    "round": "Matchday 17",
+    "away": "Leeds United FC",
+    "round": "Matchday 18",
     "competition": "ENG1"
    },
    {
-    "date": "2026-12-26",
-    "time": "20:00",
-    "home": "Newcastle United FC",
+    "date": "2026-12-29",
+    "time": "19:30",
+    "home": "Tottenham Hotspur FC",
+    "away": "Brighton & Hove Albion FC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-29",
+    "time": "20:15",
+    "home": "Everton FC",
     "away": "Manchester City FC",
-    "round": "Matchday 17",
+    "round": "Matchday 18",
     "competition": "ENG1"
    },
    {
-    "date": "2026-12-27",
-    "time": "14:00",
-    "home": "Coventry City FC",
-    "away": "Chelsea FC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-27",
-    "time": "16:30",
-    "home": "Manchester United FC",
-    "away": "Nottingham Forest FC",
-    "round": "Matchday 17",
-    "competition": "ENG1"
-   },
-   {
-    "date": "2026-12-27",
-    "time": "19:00",
-    "home": "Crystal Palace FC",
+    "date": "2026-12-30",
+    "time": "19:30",
+    "home": "Fulham FC",
     "away": "Arsenal FC",
-    "round": "Matchday 17",
+    "round": "Matchday 18",
     "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "19:30",
+    "home": "Coventry City FC",
+    "away": "Brentford FC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "19:30",
+    "home": "Newcastle United FC",
+    "away": "Nottingham Forest FC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "19:30",
+    "home": "Manchester United FC",
+    "away": "Sunderland AFC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "19:30",
+    "home": "Crystal Palace FC",
+    "away": "AFC Bournemouth",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "20:15",
+    "home": "Aston Villa FC",
+    "away": "Liverpool FC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2026-12-30",
+    "time": "20:15",
+    "home": "Ipswich Town FC",
+    "away": "Chelsea FC",
+    "round": "Matchday 18",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-01",
+    "time": "20:00",
+    "home": "Leeds United FC",
+    "away": "Everton FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "12:30",
+    "home": "Brighton & Hove Albion FC",
+    "away": "Manchester United FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Brentford FC",
+    "away": "Crystal Palace FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Arsenal FC",
+    "away": "Ipswich Town FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Sunderland AFC",
+    "away": "Hull City AFC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Liverpool FC",
+    "away": "Coventry City FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "15:00",
+    "home": "Nottingham Forest FC",
+    "away": "Fulham FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "17:30",
+    "home": "AFC Bournemouth",
+    "away": "Aston Villa FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": "14:00",
+    "home": "Chelsea FC",
+    "away": "Newcastle United FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": "16:30",
+    "home": "Manchester City FC",
+    "away": "Tottenham Hotspur FC",
+    "round": "Matchday 19",
+    "competition": "ENG1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Real Madrid CF",
+    "away": "Getafe CF",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Real Sociedad de Fútbol",
+    "away": "CA Osasuna",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Levante UD",
+    "away": "Valencia CF",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Real Racing Club de Santander",
+    "away": "Athletic Club",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Málaga CF",
+    "away": "Elche CF",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Real Betis Balompié",
+    "away": "Deportivo Alavés",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "RC Celta de Vigo",
+    "away": "RC Deportivo La Coruña",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "RCD Espanyol de Barcelona",
+    "away": "FC Barcelona",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Villarreal CF",
+    "away": "Sevilla FC",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atlético de Madrid",
+    "round": "Matchday 18",
+    "competition": "ESP1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "Le Mans FC",
+    "away": "Olympique Lyonnais",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "Stade Brestois 29",
+    "away": "Olympique de Marseille",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "ES Troyes AC",
+    "away": "Stade Rennais FC 1901",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "Toulouse FC",
+    "away": "Angers SCO",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "AS Monaco FC",
+    "away": "OGC Nice",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "Paris FC",
+    "away": "Le Havre AC",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "FC Lorient",
+    "away": "AJ Auxerre",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-02",
+    "time": null,
+    "home": "Lille OSC",
+    "away": "RC Strasbourg Alsace",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": "20:45",
+    "home": "Racing Club de Lens",
+    "away": "Paris Saint-Germain FC",
+    "round": "Matchday 15",
+    "competition": "FRA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Udinese Calcio",
+    "away": "Atalanta BC",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Como 1907",
+    "away": "US Lecce",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "AS Roma",
+    "away": "Frosinone Calcio",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Parma Calcio 1913",
+    "away": "SSC Napoli",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Cagliari Calcio",
+    "away": "Genoa CFC",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Torino FC",
+    "away": "Venezia FC",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "AC Monza",
+    "away": "AC Milan",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "FC Internazionale Milano",
+    "away": "US Sassuolo Calcio",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "Bologna FC 1909",
+    "away": "Juventus FC",
+    "round": "Matchday 17",
+    "competition": "ITA1"
+   },
+   {
+    "date": "2027-01-03",
+    "time": null,
+    "home": "ACF Fiorentina",
+    "away": "SS Lazio",
+    "round": "Matchday 17",
+    "competition": "ITA1"
    }
   ]
  },
@@ -2488,7 +2800,7 @@
   {
    "url": "https://api.github.com/orgs/openfootball/repos?per_page=100&page=1",
    "status": 200,
-   "bytes": 203721
+   "bytes": 203723
   },
   {
    "url": "https://api.github.com/repos/openfootball/champions-league/git/trees/master?recursive=1",
